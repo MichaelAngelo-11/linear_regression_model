@@ -1,0 +1,33 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Flutter
+summative/FlutterApp/.dart_tool/
+summative/FlutterApp/.flutter-plugins
+summative/FlutterApp/.flutter-plugins-dependencies
+summative/FlutterApp/build/
+summative/FlutterApp/android/.gradle/
+summative/FlutterApp/ios/Pods/
+
+# Raw downloaded archives (not needed once data/ is extracted & committed)
+student.zip
+student_raw/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+
