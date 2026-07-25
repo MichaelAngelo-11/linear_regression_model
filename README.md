@@ -7,9 +7,13 @@ Our mission is to improve the quality of high-school education by changing the l
 
 ---
 
+## GitHub Repository
+https://github.com/MichaelAngelo-11/linear_regression_model
+
 ## Live API (Swagger UI)
 **Public Swagger UI:** `https://YOUR-RENDER-APP.onrender.com/docs`
-*(Replace with your deployed Render URL after deployment — see `summative/API/README` instructions below.)*
+*(Replace with your deployed Render URL after deployment — see the "Deploy to Render" section below.)*
+
 
 ## Video Demo
 **YouTube (≤7 min):** `https://youtu.be/YOUR-VIDEO-ID`
