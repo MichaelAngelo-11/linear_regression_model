@@ -24,10 +24,10 @@ class StudentGradePredictorApp extends StatelessWidget {
 }
 
 /// -----------------------------------------------------------------------
-/// IMPORTANT: Update this constant with your deployed Render API base URL,
-/// e.g. "https://student-grade-prediction-api.onrender.com"
+/// Deployed Render API base URL.
 /// -----------------------------------------------------------------------
-const String kApiBaseUrl = "https://YOUR-RENDER-APP.onrender.com";
+const String kApiBaseUrl = "https://student-grade-prediction-api-icsr.onrender.com";
+
 
 class FieldSpec {
   final String key;
